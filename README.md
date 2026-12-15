@@ -21,6 +21,14 @@ It will show all properties of an object, with all sub-properties. Output looks 
 ## Get-ProcessRecursive.ps1
 Simple script which resturns the process and all child processes of a given -StartPID. If none is given the current PID is used. If recursive-resistant (i.e. does not loop endless on -StartPID 0, which is its own parent/child)
 
+## Get-RemoteCertSqlServer-and-TLSinfo.ps1
+Based on Get-SqlServerTlsCertificate.ps1 by https://github.com/jborean93
+Extended: Output, optionally, which TLS connection was negotiated. Warn if the DOTNET 2.x and 4.x registry settings to enable TLS 1.2 are not set.
+Script contains an example to mass-scan all servers in your AD for the used SQL certificate. Example:
+
+<img width="1083" height="417" alt="image" src="https://github.com/user-attachments/assets/d99c4d02-fe98-4681-939b-786733a47300" />
+
+
 ## Growatt COM3.ps1 ##
 Actually WORKING example how to send and receive from serial port with Powershell. Let alone sending and revieving BINARY data. In this case reading the current power and other data from a Growatt 600 MIC using an RS485-to-USB adapter. If your run it from Poertshell ISE it will output the values on screen. Else it will write it in a .CSV file using ";" as delimiter since, well, German Excel.
 
@@ -79,5 +87,5 @@ Example: Left part is the original, right part is the inverted darkened which is
 Actually working (tested with PS 5.1 on Server 2022 and Windows 11) example for Wake On LAN in pure powershell. Skips unconfigured adapters and does a correct broadcast address calculation in contrast to many other examples I found on the net + works on IPv6 as well.
 
 ## Server2025-and-Server2022-dedup-corruption-repo-test.ps1
-This is a very simple script to force the deduplication-corruption bug in nested-VM scenarios with Server 2022 and Server 2025 (Server 2019 is fine).
+This is a very simple script to force the deduplication-corruption bug in nested-VM scenarios with Server 2022 and Server 2025 (Server 2019 is fine). Currently it cannot force that error eny more, but the original issue is still there.
 Refer to this thread for more details: https://techcommunity.microsoft.com/t5/windows-server-insiders/nested-v-dedup-corruption-26100-1742-and-insider-26296-5001-and/m-p/4263322
