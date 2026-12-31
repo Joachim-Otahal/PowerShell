@@ -46,6 +46,9 @@ UPDATE August 2025: Marstek updated the firmware and Android software, works now
 ![image](https://github.com/user-attachments/assets/c2a51937-2865-4633-ad3c-d4ff62e3ebf7)
 ![IMG_20250602_160521_1 RS485 2 USB](https://github.com/user-attachments/assets/22e52db1-64ec-4df6-89e0-53f7491d67cb)
 
+## Mark-From-Web Zone.Identifier Internet Streams removal recursive.ps1.cmd ##
+This removes the "mark from web" recursive. Drag and drop the file or directory on it. If you start it without options it will ask whether to install in "Send To", which of course you can abort / deny.
+
 ## NTLMv1 SMB1 detailed audit and logging.ps1
 This activates detailled SMB1 and NTLM auditing/logging AND analyzes the eventlogs with appriopriate methods to get what needed. Requires at least Server 2012 with Powershell 5.1 and current updates.
 On subsequent runs it only analyzes the event logs when auditing/logging. Reports saved as .CSV on Desktop. Default delimiter is ";" for Germany, edit the script if you need it different.
